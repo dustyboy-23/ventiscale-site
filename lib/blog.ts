@@ -12,6 +12,17 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "google-ads-management-cost",
+    title: "Google Ads Management Cost: What You Should Pay Each Month",
+    description:
+      "What should you pay to have someone run your Google ads? The two pricing models, what each costs as your budget grows, and what a fair fee covers.",
+    date: "2026-12-01",
+    author: "Dustin Gilmour",
+    readTime: "7 min",
+    tags: ["google ads", "ppc", "ads management", "pricing", "small business"],
+    image: "/opengraph-image",
+  },
+  {
     slug: "dtc-graveyard-50-brands-platform-dependency-2026",
     title:
       "50 DTC brands failed in 4 years. The pattern is what your agency is still running.",
