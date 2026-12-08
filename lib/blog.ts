@@ -12,6 +12,17 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "why-is-my-business-not-showing-up-on-google",
+    title: "Why Is My Business Not Showing Up on Google? 9 Fixes",
+    description:
+      "Your business isn't showing up on Google for one of nine reasons. Run a 15-minute check to find which one, then fix it.",
+    date: "2026-12-08",
+    author: "Dustin Gilmour",
+    readTime: "7 min",
+    tags: ["seo", "local seo", "google business profile", "small business"],
+    image: "/opengraph-image",
+  },
+  {
     slug: "google-ads-management-cost",
     title: "Google Ads Management Cost: What You Should Pay Each Month",
     description:
