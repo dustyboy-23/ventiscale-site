@@ -12,6 +12,17 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "how-much-does-email-marketing-cost",
+    title: "How Much Does Email Marketing Cost for a Small Business?",
+    description:
+      "How much does email marketing cost a small business? The tool by list size, what done-for-you runs each month, and how to add up your own.",
+    date: "2026-12-15",
+    author: "Dustin Gilmour",
+    readTime: "7 min",
+    tags: ["email marketing", "pricing", "small business", "done-for-you"],
+    image: "/opengraph-image",
+  },
+  {
     slug: "why-is-my-business-not-showing-up-on-google",
     title: "Why Is My Business Not Showing Up on Google? 9 Fixes",
     description:
