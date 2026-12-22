@@ -12,6 +12,17 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "how-much-does-seo-cost",
+    title: "How Much Does SEO Cost for a Small Business in 2026?",
+    description:
+      "How much does SEO cost? Survey prices by month, hour and project, what each price level really buys, and the red flags at the cheap end.",
+    date: "2026-12-22",
+    author: "Dustin Gilmour",
+    readTime: "7 min",
+    tags: ["seo", "pricing", "small business", "search"],
+    image: "/opengraph-image",
+  },
+  {
     slug: "how-much-does-email-marketing-cost",
     title: "How Much Does Email Marketing Cost for a Small Business?",
     description:
