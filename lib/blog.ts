@@ -12,6 +12,17 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "what-does-a-marketing-agency-do",
+    title: "What Does a Marketing Agency Do for a Small Business?",
+    description:
+      "What does a marketing agency do for a small business? The real monthly work, who handles it, what you still do, and when you don't need one.",
+    date: "2026-12-29",
+    author: "Dustin Gilmour",
+    readTime: "8 min",
+    tags: ["marketing agency", "small business", "done-for-you", "pricing"],
+    image: "/opengraph-image",
+  },
+  {
     slug: "how-much-does-seo-cost",
     title: "How Much Does SEO Cost for a Small Business in 2026?",
     description:
